@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="EventPromo Guinée promeut les cérémonies, fêtes culturelles, cours de vacances et campagnes scolaires en Guinée."
+    />
+    <title>EventPromo Guinée | Événements promotionnels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#accueil" aria-label="EventPromo Guinée">
+        <span class="brand-mark">EP</span>
+        <span>EventPromo Guinée</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#evenements">Événements</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1800&q=85"
+            alt=""
+          />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Plateforme événementielle en Guinée</p>
+          <h1>EventPromo Guinée</h1>
+          <p>
+            Donnez plus de visibilité à vos cérémonies, fêtes, cours de vacances et campagnes
+            scolaires avec une vitrine claire, moderne et orientée inscription.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#evenements">Voir les événements</a>
+            <a class="btn btn-light" href="#contact">Nous contacter</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Chiffres clés">
+        <div class="stat">
+          <strong data-counter="120">0</strong>
+          <span>événements accompagnés</span>
+        </div>
+        <div class="stat">
+          <strong data-counter="18">0</strong>
+          <span>partenaires actifs</span>
+        </div>
+        <div class="stat">
+          <strong data-counter="9500">0</strong>
+          <span>participants touchés</span>
+        </div>
+      </section>
+
+      <section class="section intro" id="apropos">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Notre mission</p>
+          <h2>Centraliser la promotion des événements qui créent du lien.</h2>
+          <p>
+            EventPromo Guinée aide les organisateurs à présenter leurs activités, partager les
+            informations essentielles et transformer l’intérêt du public en inscriptions concrètes.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <span class="feature-icon">01</span>
+            <h3>Visibilité</h3>
+            <p>Une présentation claire des dates, lieux, programmes et partenaires.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon">02</span>
+            <h3>Conversion</h3>
+            <p>Des appels à l’action directs pour les inscriptions, WhatsApp et contacts.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon">03</span>
+            <h3>Confiance</h3>
+            <p>Galerie, témoignages et contenus éditoriaux pour renforcer l’image de marque.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section events-section" id="evenements">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Programmation</p>
+          <h2>Événements à promouvoir</h2>
+          <p>Filtrez les catégories pour trouver rapidement l’activité qui correspond au public.</p>
+        </div>
+
+        <div class="filters reveal" aria-label="Filtres des événements">
+          <button class="filter-btn active" type="button" data-filter="all">Tous</button>
+          <button class="filter-btn" type="button" data-filter="oscars">Oscars</button>
+          <button class="filter-btn" type="button" data-filter="fetes">Fêtes</button>
+          <button class="filter-btn" type="button" data-filter="cours">Cours</button>
+          <button class="filter-btn" type="button" data-filter="fournitures">Fournitures</button>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card reveal" data-category="oscars">
+            <img
+              src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=900&q=80"
+              alt="Cérémonie de récompense avec scène éclairée"
+            />
+            <div>
+              <span>Oscars</span>
+              <h3>Soirée des distinctions</h3>
+              <p>Cérémonie de récompense dédiée aux talents, écoles et partenaires remarquables.</p>
+              <a href="#contact">S’inscrire</a>
+            </div>
+          </article>
+
+          <article class="event-card reveal" data-category="fetes">
+            <img
+              src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80"
+              alt="Public lors d'un événement festif"
+            />
+            <div>
+              <span>Fêtes</span>
+              <h3>Festival jeune public</h3>
+              <p>Une expérience festive avec musique, animation, stands partenaires et concours.</p>
+              <a href="#contact">Participer</a>
+            </div>
+          </article>
+
+          <article class="event-card reveal" data-category="cours">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80"
+              alt="Étudiants en séance de cours"
+            />
+            <div>
+              <span>Cours</span>
+              <h3>Programme vacances utiles</h3>
+              <p>Des cours de renforcement pour élèves et étudiants pendant les vacances.</p>
+              <a href="#contact">Réserver</a>
+            </div>
+          </article>
+
+          <article class="event-card reveal" data-category="fournitures">
+            <img
+              src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80"
+              alt="Fournitures scolaires rangées sur une table"
+            />
+            <div>
+              <span>Fournitures</span>
+              <h3>Rentrée bien préparée</h3>
+              <p>Campagnes de vente, promotions et packs scolaires pour les familles.</p>
+              <a href="#contact">Commander</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="galerie">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Galerie</p>
+          <h2>Moments forts</h2>
+        </div>
+        <div class="gallery">
+          <img
+            class="reveal"
+            src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80"
+            alt="Conférence avec public"
+          />
+          <img
+            class="reveal"
+            src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=80"
+            alt="Groupe de participants souriants"
+          />
+          <img
+            class="reveal"
+            src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80"
+            alt="Salle d'événement avec scène"
+          />
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Témoignages</p>
+          <h2>Ils nous font confiance</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial reveal">
+            <blockquote>
+              “La communication de notre cérémonie a gagné en clarté et les inscriptions sont
+              arrivées plus vite.”
+            </blockquote>
+            <figcaption>Aminata B. · Organisatrice</figcaption>
+          </figure>
+          <figure class="testimonial reveal">
+            <blockquote>
+              “Le site permet aux parents de comprendre l’offre scolaire sans perdre de temps.”
+            </blockquote>
+            <figcaption>Mamadou D. · Responsable pédagogique</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Parlons de votre prochain événement.</h2>
+          <p>
+            Envoyez les détails de votre activité. Nous vous aidons à construire une présentation
+            claire, attractive et prête à être partagée.
+          </p>
+          <div class="contact-list">
+            <a href="tel:+224620000000">+224 620 00 00 00</a>
+            <a href="mailto:eventpromo@gmail.com">eventpromo@gmail.com</a>
+            <a href="https://wa.me/224620000000">WhatsApp Business</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" novalidate>
+          <label>
+            Nom complet
+            <input type="text" name="name" autocomplete="name" required minlength="3" />
+          </label>
+          <label>
+            Adresse email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            Type d’événement
+            <select name="eventType" required>
+              <option value="">Choisir une catégorie</option>
+              <option>Oscars et distinctions</option>
+              <option>Fête ou événement culturel</option>
+              <option>Cours de vacances</option>
+              <option>Fournitures scolaires</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required minlength="12"></textarea>
+          </label>
+          <p class="form-message" role="status" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit">Envoyer la demande</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 EventPromo Guinée. Tous droits réservés.</p>
+      <div>
+        <a href="#accueil">Facebook</a>
+        <a href="#accueil">Instagram</a>
+        <a href="#accueil">LinkedIn</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
